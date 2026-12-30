@@ -9,6 +9,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Changed
  - Use shared release script
+ - Add mise config
 
 ## [0.1.1] - 2026-04-03
 
