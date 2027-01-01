@@ -7,6 +7,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.1.2] - 2027-01-01
+
 ### Changed
  - Support analyzer 13.x and 14.x.
  - Use shared release script.
